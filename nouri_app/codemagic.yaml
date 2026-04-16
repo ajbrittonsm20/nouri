@@ -1,0 +1,35 @@
+workflows:
+  ios-release-no-shorebird:
+    name: iOS Release
+    
+    # UPDATED: Changed the runner from mac_mini_m1 to mac_mini_m2 as requested.
+    instance_type: mac_mini_m2 
+
+    # 1. Configuration for the Build Environment
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+      
+     
+    # 2. Build Steps
+    scripts:
+      - name: Install Code Signing Assets
+        script: |
+          # This command ensures all profiles and certificates are installed from Codemagic UI
+          keychain initialize
+          
+      - name: Get Dependencies
+        script: |
+          flutter clean
+          flutter pub get
+          
+      - name: Build and Archive IPA
+        script: |
+          # This command will now succeed because the signing assets are initialized
+          flutter build ipa --release
+
+    # 3. Artifact Collection
+    artifacts:
+      # We target the .ipa file that the 'flutter build ipa' command creates.
+      - build/ios/ipa/*.ipa

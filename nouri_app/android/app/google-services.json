@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418779903006",
+    "project_id": "nouri-6045d",
+    "storage_bucket": "nouri-6045d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418779903006:android:b466381e30de1ee48e6a0f",
+        "android_client_info": {
+          "package_name": "com.nouri.appname"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCD72YyyfMKviNq_1MbN2AtQSOBO3C_Ro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

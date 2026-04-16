@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>924554852610-7vfbs91ibd0m09jg7223ukapt05dglrn.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.924554852610-7vfbs91ibd0m09jg7223ukapt05dglrn</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>924554852610-vsie9ri4o5mn890n5i91nvip0jmoc94d.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDUkexJsbKfKUfVzTh8bh0e1RLWSiwXf9o</string>
+	<key>GCM_SENDER_ID</key>
+	<string>924554852610</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.nouriApp</string>
+	<key>PROJECT_ID</key>
+	<string>nouri-2a44a</string>
+	<key>STORAGE_BUCKET</key>
+	<string>nouri-2a44a.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:924554852610:ios:b6fd7d4e11163a8b696a1b</string>
+</dict>
+</plist>

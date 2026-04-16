@@ -1,0 +1,97 @@
+name: nouri_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  animate_do: ^3.1.2
+  cupertino_icons: ^1.0.8
+  dart_openai: ^5.1.0
+  flutter_social_button: ^1.1.6+1
+  intl: ^0.20.2
+  flutterfire_cli: ^0.1.1+2
+  firebase_core: ^4.2.1
+  cloud_firestore: ^6.1.0
+  firebase_auth: ^6.1.2
+  google_sign_in: ^7.2.0
+  firebase_storage: ^13.0.4
+  firebase_messaging: ^16.0.4
+  shared_preferences: ^2.5.3
+  google_generative_ai: ^0.4.7
+  url_launcher: ^6.3.2
+  image_picker: ^1.2.1
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # Updated to latest version
+  flutter_launcher_icons: ^0.11.0
+
+# ==========================================
+# CONFIGURATION BLOCK (MUST BE FLUSH LEFT)
+# ==========================================
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/icon.png
+    - assets/images/logo.png
+    - assets/images/white_logo.png
+    - assets/images/splash_vector.png
+    - assets/images/bg/
+    - assets/images/signup_vector.png
+    - assets/images/nouri_illustration1.png
+    - assets/images/nouri_illustration2.png
+    - assets/images/nouri_illustration3.png
+    - assets/images/nouri_illustration4.png
+    - assets/images/socialIcons/Social button1.png
+    - assets/images/socialIcons/Social button2.png
+    - assets/images/socialIcons/Social button3.png
+    - assets/images/socialIcons/Social button4.png
+    - assets/images/aiMeals/meal1.png
+    - assets/images/aiMeals/meal2.png
+    - assets/images/aiMeals/meal3.png
+    - assets/images/aiMeals/meal4.png  
+    - assets/images/aiMeals/meal5.png
+    - assets/images/aiMeals/meal6.png
+    - assets/images/aiMeals/meal7.png
+    - assets/images/aiMeals/meal8.png
+    - assets/images/catagorey/all.png
+    - assets/images/catagorey/breakfast.png
+    - assets/images/catagorey/lunch.png
+    - assets/images/catagorey/dinner.png
+  fonts:
+    - family: GillSans
+      fonts:
+        - asset: assets/fonts/Gill Sans.otf
+        - asset: assets/fonts/Gill Sans Italic.otf
+          style: italic
+        - asset: assets/fonts/Gill Sans Light.otf
+          weight: 300
+        - asset: assets/fonts/Gill Sans Light Italic.otf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/Gill Sans Medium.otf
+          weight: 500
+        - asset: assets/fonts/Gill Sans Medium Italic.otf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Gill Sans Bold.otf
+          weight: 700
+        - asset: assets/fonts/Gill Sans Bold Italic.otf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/Gill Sans Heavy.otf
+          weight: 900

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default web client ID for Google Sign-In -->
+    <!-- Get this from Firebase Console: -->
+    <!-- 1. Go to https://console.firebase.google.com -->
+    <!-- 2. Select project: nouri-6045d -->
+    <!-- 3. Go to Project Settings > Your apps > Web app -->
+    <!-- 4. Copy the OAuth 2.0 Client ID (Web client) -->
+    <!-- Format: PROJECT_NUMBER-XXXXX.apps.googleusercontent.com -->
+    <!-- For now using a placeholder - replace with actual web client ID -->
+    <string name="default_web_client_id">418779903006-PLACEHOLDER.apps.googleusercontent.com</string>
+</resources>
